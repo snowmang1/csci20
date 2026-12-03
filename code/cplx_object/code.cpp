@@ -5,7 +5,6 @@ int main() {
     return 0;
 }
 
-int Nat_arith::addition() {
-    answer = left + right;
-    return 0;
+int Nat_arith::add(int l, int r) {
+    return l + r;
 }
