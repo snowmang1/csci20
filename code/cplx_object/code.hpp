@@ -32,6 +32,9 @@ public:
     int mult(int, int);
     void Z_multilication() { z_answer = mult(z_left, z_right);
                              return ;}
+    int expo(int, int);
+    void Z_expo() { z_answer = expo(z_left, z_right);
+                             return ;}
 };
 
 Z_arith::Z_arith() {
